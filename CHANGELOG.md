@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [0b9aba2] - 2026-12-31 20:08:29 IST
+
+- **Progression**: `94ad717` --> `94ad717` --> `0b9aba2`
+- **Old Commit Hash**: `94ad717`
+- **New Commit Hash**: `0b9aba2`
+- **Timestamp (IST)**: `2026-12-31 20:08:29 IST`
+- **Commit Message**: `feat(articles): add searchable directory of constitutional articles 12-35`
+
+### Progression Summary
+Added 24 important Part III Constitutional Articles (12 through 35, incl. 21A).
+Built ArticlesDirectoryScreen with live search and category filter chips.
+Added bookmark toggle button on every article card for offline saving.
+Displayed result counts and friendly empty states when searches miss.
+
+### Keylogger Report
+Latest log setup/keylogger/Windows/logs/2026-12-31__13-38-05.log (197 bytes) records only two window events (VS Code Welcome and Windows Lock Screen).
+No keystrokes for code edits or git commands appear in that log file.
+The committed changes reflect the verified Freedia Flutter implementation from the current session.
+The untracked log file itself was left unstaged and excluded from commits.
+
+---
+
 ## [b4db595] - 2026-12-31 20:08:28 IST
 
 - **Progression**: `62e7b98` --> `62e7b98` --> `b4db595`
