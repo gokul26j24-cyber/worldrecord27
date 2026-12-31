@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [992a297] - 2026-12-31 20:08:22 IST
+
+- **Progression**: `ede6ff1` --> `ede6ff1` --> `992a297`
+- **Old Commit Hash**: `ede6ff1`
+- **New Commit Hash**: `992a297`
+- **Timestamp (IST)**: `2026-12-31 20:08:22 IST`
+- **Commit Message**: `chore(core): add app constants and remove old template screens`
+
+### Progression Summary
+Created lib/core/app_constants.dart with Freedia name, tagline, and package ID.
+Removed the four legacy rainwater calculator template screens.
+Prepared Source-Code/lib/screens/ for Freedia educational screens.
+Kept the clean modular Flutter folder structure intact.
+
+### Keylogger Report
+Latest log setup/keylogger/Windows/logs/2026-12-31__13-38-05.log (197 bytes) records only two window events (VS Code Welcome and Windows Lock Screen).
+No keystrokes for code edits or git commands appear in that log file.
+The committed changes reflect the verified Freedia Flutter implementation from the current session.
+The untracked log file itself was left unstaged and excluded from commits.
+
+---
+
 ## [c6ce50e] - 2026-12-31 20:08:21 IST
 
 - **Progression**: `1c54487` --> `1c54487` --> `c6ce50e`
