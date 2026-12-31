@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [4820e5c] - 2026-12-31 20:08:31 IST
+
+- **Progression**: `a7a8eb0` --> `a7a8eb0` --> `4820e5c`
+- **Old Commit Hash**: `a7a8eb0`
+- **New Commit Hash**: `4820e5c`
+- **Timestamp (IST)**: `2026-12-31 20:08:31 IST`
+- **Commit Message**: `feat(state): add offline cache, bookmarks, progress, and settings screens`
+
+### Progression Summary
+Added OfflineContentService caching Rights, Duties, Articles, and Facts locally.
+Added BookmarksStore, UserProgressStore, and SettingsStore via SharedPreferences.
+Built BookmarksScreen, ProfileScreen (with safe _EditNameDialog), and SettingsScreen.
+Enabled Light/Dark/System theme switching and 85%-130% font-size slider.
+
+### Keylogger Report
+Latest log setup/keylogger/Windows/logs/2026-12-31__13-38-05.log (197 bytes) records only two window events (VS Code Welcome and Windows Lock Screen).
+No keystrokes for code edits or git commands appear in that log file.
+The committed changes reflect the verified Freedia Flutter implementation from the current session.
+The untracked log file itself was left unstaged and excluded from commits.
+
+---
+
 ## [39b11f4] - 2026-12-31 20:08:30 IST
 
 - **Progression**: `8b5ef3c` --> `8b5ef3c` --> `39b11f4`
