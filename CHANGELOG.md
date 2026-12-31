@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [7c632ad] - 2026-12-31 20:08:27 IST
+
+- **Progression**: `f6cff23` --> `f6cff23` --> `7c632ad`
+- **Old Commit Hash**: `f6cff23`
+- **New Commit Hash**: `7c632ad`
+- **Timestamp (IST)**: `2026-12-31 20:08:27 IST`
+- **Commit Message**: `feat(learn): add freedom of religion screen (articles 25-28)`
+
+### Progression Summary
+Added ReligionArticle model covering Articles 25, 26, 27, and 28.
+Explained secularism and religious freedom with real examples from India.
+Designed RightToReligionScreen with clear article pills and icon badges.
+Added Harmony in Diversity summary highlighting equal respect for faiths.
+
+### Keylogger Report
+Latest log setup/keylogger/Windows/logs/2026-12-31__13-38-05.log (197 bytes) records only two window events (VS Code Welcome and Windows Lock Screen).
+No keystrokes for code edits or git commands appear in that log file.
+The committed changes reflect the verified Freedia Flutter implementation from the current session.
+The untracked log file itself was left unstaged and excluded from commits.
+
+---
+
 ## [d01a802] - 2026-12-31 20:08:26 IST
 
 - **Progression**: `3ccd649` --> `3ccd649` --> `d01a802`
