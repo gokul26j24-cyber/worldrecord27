@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [c7ea6ad] - 2026-12-31 20:08:27 IST
+
+- **Progression**: `f12fd4f` --> `f12fd4f` --> `c7ea6ad`
+- **Old Commit Hash**: `f12fd4f`
+- **New Commit Hash**: `c7ea6ad`
+- **Timestamp (IST)**: `2026-12-31 20:08:27 IST`
+- **Commit Message**: `feat(learn): add cultural and educational rights screen (articles 29-30)`
+
+### Progression Summary
+Added CulturalArticle data covering Articles 29 and 30 clearly.
+Listed practical ways citizens can protect mother tongues and heritage.
+Added simple examples of minority educational institutions and fair access.
+Designed CulturalRightsScreen with Unity Through Diversity summary card.
+
+### Keylogger Report
+Latest log setup/keylogger/Windows/logs/2026-12-31__13-38-05.log (197 bytes) records only two window events (VS Code Welcome and Windows Lock Screen).
+No keystrokes for code edits or git commands appear in that log file.
+The committed changes reflect the verified Freedia Flutter implementation from the current session.
+The untracked log file itself was left unstaged and excluded from commits.
+
+---
+
 ## [7c632ad] - 2026-12-31 20:08:27 IST
 
 - **Progression**: `f6cff23` --> `f6cff23` --> `7c632ad`
