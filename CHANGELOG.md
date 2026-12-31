@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d01a802] - 2026-12-31 20:08:26 IST
+
+- **Progression**: `3ccd649` --> `3ccd649` --> `d01a802`
+- **Old Commit Hash**: `3ccd649`
+- **New Commit Hash**: `d01a802`
+- **Timestamp (IST)**: `2026-12-31 20:08:26 IST`
+- **Commit Message**: `feat(learn): add right against exploitation screen (articles 23-24)`
+
+### Progression Summary
+Added ExploitationArticle data covering Articles 23 and 24 in simple language.
+Added dedicated focus callouts on forced labour and hazardous child labour.
+Included practical examples and key takeaways protecting human dignity.
+Added importance summary card connecting Article 24 to child education.
+
+### Keylogger Report
+Latest log setup/keylogger/Windows/logs/2026-12-31__13-38-05.log (197 bytes) records only two window events (VS Code Welcome and Windows Lock Screen).
+No keystrokes for code edits or git commands appear in that log file.
+The committed changes reflect the verified Freedia Flutter implementation from the current session.
+The untracked log file itself was left unstaged and excluded from commits.
+
+---
+
 ## [e351ea0] - 2026-12-31 20:08:26 IST
 
 - **Progression**: `6a3c0c4` --> `6a3c0c4` --> `e351ea0`
