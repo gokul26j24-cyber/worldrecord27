@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [952a0a4] - 2026-12-31 20:08:31 IST
+
+- **Progression**: `3d42313` --> `3d42313` --> `952a0a4`
+- **Old Commit Hash**: `3d42313`
+- **New Commit Hash**: `952a0a4`
+- **Timestamp (IST)**: `2026-12-31 20:08:31 IST`
+- **Commit Message**: `feat(app): wire routes, home dashboard, main entry, and passing widget tests`
+
+### Progression Summary
+Registered all named routes across splash, welcome, learn, duties, articles, quiz, bookmarks, profile, and settings.
+Connected HomeScreen 5-tab navigation, daily fact, progress card, and instant search.
+Initialized offline cache, bookmarks, progress, and settings in main.dart.
+Updated widget_test.dart so all 17 tests pass with zero analyzer issues.
+
+### Keylogger Report
+Latest log setup/keylogger/Windows/logs/2026-12-31__13-38-05.log (197 bytes) records only two window events (VS Code Welcome and Windows Lock Screen).
+No keystrokes for code edits or git commands appear in that log file.
+The committed changes reflect the verified Freedia Flutter implementation from the current session.
+The untracked log file itself was left unstaged and excluded from commits.
+
+---
+
 ## [4820e5c] - 2026-12-31 20:08:31 IST
 
 - **Progression**: `a7a8eb0` --> `a7a8eb0` --> `4820e5c`
